@@ -1,0 +1,30 @@
+CURRENT GOALS:
+
+
+
+Want: 
+    - input piece of armor, get graph of what quests you should do and how many
+    you will likely have to do
+    - can update graph by inputting already obtained items
+
+    - handle multiple pieces of armor at once, list multiple quests needed
+    to get all parts
+
+all goal:
+    - expected number of quests to obtain x items with drop chance y% DONE
+    - Implement Quest class, get expected value of each A reward DONE
+      - get B rewards and sub Rewards DONE
+      - get C/D rewards DONE
+    - Implement Monster class, get expected value of each carve/cap/part break DONE
+    - Add Monster to Quest class DONE
+    - Get total expected value of in item for a quest DONE
+    - Input a quest and an item, it tells you expected number of hunts, and
+    if you should cap or kill each monster DONE
+
+    - Finish calculating all rewards
+      - figure out plan for shiny 1 + shiny 2
+      - Implement A2 rewards
+      - Hunt x / Slay x / repel / fort hp rewards
+    - deviants???
+
+
